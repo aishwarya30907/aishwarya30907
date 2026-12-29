@@ -1,4 +1,4 @@
-# Hey there! I'm Aishwarya 👋
+# Hey there! I'm A Aishwarya 👋
 
 ### 🎓 Electronics & Communication Engineering Student
 
@@ -88,13 +88,24 @@ A project concept intended to support emergency detection and timely response.
 
 ---
 
-### 🏢 Industry Exposure
+### 🏢 Industrial Exposure & Internships
 
-**Integral Coach Factory (ICF), Chennai**
+**1. National Institute of Wind Energy (NIWE)**  
+*Internship | 15 Days | December 2026*
 
-*Industrial Internship | June–July 2026*
+Gaining exposure to wind energy technologies, meteorological monitoring systems and embedded-system applications in renewable energy.
 
-Gained exposure to railway coach manufacturing, industrial automation, LHB bogie assembly, coach electrical systems and quality inspection processes.
+**2. National Small Industries Corporation (NSIC)**  
+*Internship – Embedded Systems | 1 Week | December 2026*
+
+Gained introductory exposure to embedded systems and their practical applications through an internship focused on embedded technologies.
+
+**3. Integral Coach Factory (ICF), Chennai**  
+*Industrial Internship | 15 Days | June–July 2026*
+
+- Gained exposure to railway coach manufacturing, furnishing and LHB bogie assembly.
+- Observed CNC laser and plasma cutting, robotic welding, hydraulic pressing and quality inspection.
+- Learned about coach electrical systems, industrial power distribution, wiring, inspection and testing procedures.
 
 ---
 
