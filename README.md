@@ -112,7 +112,7 @@ Gained exposure to railway coach manufacturing, industrial automation, LHB bogie
 
 I'm always happy to connect with people who love technology, share ideas, collaborate on projects and explore new opportunities.
 
-[LinkedIn](www.linkedin.com/in/a-aishwarya-475104322) · [GitHub](https://github.com/aishwarya30907)
+[LinkedIn](https://www.linkedin.com/in/a-aishwarya-475104322) · [GitHub](https://github.com/aishwarya30907)
 
 ---
 
